@@ -16,7 +16,7 @@ tags:
   - Servant_King
   - Life_of_Jesus
   - Mark_10_-45
-  - Cross_and_Ressurection
+  - Cross_and_Resurection
   - Kingdom_of_God
   - Gospel_Message
   - Great_Commission
@@ -26,7 +26,7 @@ keywords:
   - Gospel_of_Mark_Overview
   - Mark_Bible_Overview
   - Jesus_the_Messiah
-  - Lide_of_Jesus_in_Mark
+  - Life_of_Jesus_in_Mark
   - Bible_Overview_Mark
   - Jesus_came_to_Serve
   - Mark_for_Beginners
@@ -34,7 +34,7 @@ keywords:
   - Mark_Bible_Study
   - New_Testament_Overview_Mark
   - Son_of_Man_Ransom_for_Many
-date: 2026-12-05
+date: 2026-12-04
 draft: false
 featureImage: /img/default-feature.jpg
 ---

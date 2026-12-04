@@ -7,14 +7,14 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 </copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://wordsoflifelibrary.org/categories/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://wordsoflifelibrary.org/categories/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>Bible_Study</title>
-      <link>https://wordsoflifelibrary.org/categories/bible_study/</link>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Bible_Study_Resources</title>
+      <link>https://wordsoflifelibrary.org/categories/bible_study_resources/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://wordsoflifelibrary.org/categories/bible_study/</guid>
+      <guid>https://wordsoflifelibrary.org/categories/bible_study_resources/</guid>
       <description></description>
       
     </item>
@@ -22,7 +22,7 @@
     <item>
       <title>Biblical_Interpretation</title>
       <link>https://wordsoflifelibrary.org/categories/biblical_interpretation/</link>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>https://wordsoflifelibrary.org/categories/biblical_interpretation/</guid>
       <description></description>
@@ -32,7 +32,7 @@
     <item>
       <title>Biblical_Overview</title>
       <link>https://wordsoflifelibrary.org/categories/biblical_overview/</link>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>https://wordsoflifelibrary.org/categories/biblical_overview/</guid>
       <description></description>
@@ -42,9 +42,49 @@
     <item>
       <title>Christian_Teaching</title>
       <link>https://wordsoflifelibrary.org/categories/christian_teaching/</link>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>https://wordsoflifelibrary.org/categories/christian_teaching/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Gospel_of_Mark</title>
+      <link>https://wordsoflifelibrary.org/categories/gospel_of_mark/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://wordsoflifelibrary.org/categories/gospel_of_mark/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>New_testament</title>
+      <link>https://wordsoflifelibrary.org/categories/new_testament/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://wordsoflifelibrary.org/categories/new_testament/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Theology</title>
+      <link>https://wordsoflifelibrary.org/categories/theology/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://wordsoflifelibrary.org/categories/theology/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Bible_Study</title>
+      <link>https://wordsoflifelibrary.org/categories/bible_study/</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://wordsoflifelibrary.org/categories/bible_study/</guid>
       <description></description>
       
     </item>
@@ -60,41 +100,11 @@
     </item>
     
     <item>
-      <title>New_testament</title>
-      <link>https://wordsoflifelibrary.org/categories/new_testament/</link>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://wordsoflifelibrary.org/categories/new_testament/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Theology</title>
-      <link>https://wordsoflifelibrary.org/categories/theology/</link>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://wordsoflifelibrary.org/categories/theology/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>New_testament_Overview</title>
       <link>https://wordsoflifelibrary.org/categories/new_testament_overview/</link>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>https://wordsoflifelibrary.org/categories/new_testament_overview/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Bible_Study_Resources</title>
-      <link>https://wordsoflifelibrary.org/categories/bible_study_resources/</link>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://wordsoflifelibrary.org/categories/bible_study_resources/</guid>
       <description></description>
       
     </item>
