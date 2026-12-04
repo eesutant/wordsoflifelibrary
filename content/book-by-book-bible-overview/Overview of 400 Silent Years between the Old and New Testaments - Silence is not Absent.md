@@ -1,5 +1,5 @@
 ---
-title: Overview of 400 Silent Years between the Old and New Testaments - Silence is not Absent 🟢 NEW
+title: Overview of 400 Silent Years between the Old and New Testaments - Silence is not Absent
 description: An in-depth overview of Malachi, the last book of the Old Testament, exploring spiritual drift, covenant faithfulness, the coming Messiah, and God's call to return to Him in wholehearted devotion.
 categories:
   - Biblical_Overview
