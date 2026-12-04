@@ -15,7 +15,7 @@ tags:
   - Jesus_Christ
   - Servant_King
   - Life_of_Jesus
-  - Mark_10_-_45
+  - Mark_10_-45
   - Cross_and_Ressurection
   - Kingdom_of_God
   - Gospel_Message
