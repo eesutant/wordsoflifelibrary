@@ -1,5 +1,5 @@
 ---
-title: Overview of Matthew Part 1 - Recognizing the King (Matthew 1-16) 🟢 NEW
+title: Overview of Matthew Part 1 - Recognizing the King (Matthew 1-16)
 description: Recognizing the King explores Matthew 1-16, showing how Jesus reveals Himself as God's promised Messiah, King, and Son of God, inviting every reader to decide who He truly is.
 categories:
   - Biblical_Overview
