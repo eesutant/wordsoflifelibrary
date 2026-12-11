@@ -196,5 +196,6 @@ The Son of Man who came, sought, and saved still invites us to follow Him today.
 For more references, please see the following:
 
 - [Luke: The Perfect Man](https://www.raystedman.org/bible-overview/adventuring/luke-the-perfect-man)
-- [Bible Project: Luke](https://bibleproject.com/guides/book-of-luke/)
+- [Bible Project: Luke Part 1](https://bibleproject.com/guides/book-of-luke/)
+- [Bible Project: Luke Part 2](https://bibleproject.com/videos/luke-10-24/)
 - [The Gospel Coalition - Commentary on Luke](https://www.thegospelcoalition.org/commentary/luke/)
