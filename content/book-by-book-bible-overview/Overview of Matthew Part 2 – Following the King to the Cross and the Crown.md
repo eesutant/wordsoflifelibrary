@@ -1,5 +1,5 @@
 ---
-title: Overview of Matthew Part 2 – Following the King to the Cross and the Crown 🟢 NEW
+title: Overview of Matthew Part 2 – Following the King to the Cross and the Crown
 description: Follow Jesus from Peter's confession to the cross and resurrection as Matthew reveals the true nature of God's King and what it means to live under His rule.
 categories:
   - Biblical_Overview
