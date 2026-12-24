@@ -9,6 +9,8 @@ tags:
 date: 2026-01-20
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /blog/overview-of-revelation---the-ending-that-makes-sense-of-everything/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections.
 
