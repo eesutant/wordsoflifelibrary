@@ -11,6 +11,9 @@ draft: false
 featureImage: /img/default-feature.jpg
 aliases:
   - /blog/overview-of-the-whole-bible---a-divine-library-with-one-grand-story/
+  - /big-picture-of-the-bible/overview-of-the-whole-bible---a-divine-library-with-one-grand-story/
+  - /bible-survey/overview-of-the-whole-bible-bangla-version/
+  - /big-picture-of-the-bible/overview-of-the-whole-bible---a-divine-library-with-one-grand-story/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections_
 
