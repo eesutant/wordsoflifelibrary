@@ -9,6 +9,11 @@ tags:
 date: 2026-01-15
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /bible-roadmap/overview-of-the-last-eight-prophets---from-jonah-ot-malachi---things-surely-to-be-believed/
+  - /bible-survey/overview-of-the-last-eight-prophets---from-jonah-ot-malachi---things-surely-to-be-believed/
+  - /big-picture-of-the-bible/overview-of-the-last-eight-prophets---from-jonah-ot-malachi---things-surely-to-be-believed/
+  - /blog/overview-of-the-last-eight-prophets---from-jonah-ot-malachi---things-surely-to-be-believed/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections.
 
