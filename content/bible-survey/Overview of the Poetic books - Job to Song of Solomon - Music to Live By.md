@@ -9,6 +9,10 @@ tags:
 date: 2026-01-12
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /bible-survey/overview-of-the-poetic-books---job/
+  - /big-picture-of-the-bible/overview-of-the-poetic-books---job/
+  - /blog/overview-of-the-poetic-books---job/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections.
 
