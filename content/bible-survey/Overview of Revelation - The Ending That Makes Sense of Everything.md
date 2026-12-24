@@ -11,6 +11,7 @@ draft: false
 featureImage: /img/default-feature.jpg
 aliases:
   - /blog/overview-of-revelation---the-ending-that-makes-sense-of-everything/
+  - /big-picture-of-the-bible/overview-of-revelation---the-ending-that-makes-sense-of-everything/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections.
 
