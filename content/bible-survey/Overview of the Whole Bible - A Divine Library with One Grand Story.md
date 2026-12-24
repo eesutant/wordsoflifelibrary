@@ -9,6 +9,8 @@ tags:
 date: 2025-09-13
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /blog/overview-of-the-whole-bible---a-divine-library-with-one-grand-story/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections_
 
