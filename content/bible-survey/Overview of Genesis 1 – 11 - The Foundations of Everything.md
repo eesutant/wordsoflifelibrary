@@ -9,6 +9,9 @@ tags:
 date: 2025-09-18
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /big-picture-of-the-bible/overview-of-genesis-1--11---the-foundations-of-everything/
+  - /blog/overview-of-genesis-1--11---the-foundations-of-everything/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections_
 
