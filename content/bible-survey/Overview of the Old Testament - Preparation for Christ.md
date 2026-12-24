@@ -9,6 +9,8 @@ tags:
 date: 2025-09-14
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /blog/overview-of-the-old-testament---preparation-for-christ/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections_
 
