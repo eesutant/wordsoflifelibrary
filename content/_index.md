@@ -4,6 +4,8 @@ description: "A space where the richness of God’s Word is explored with depth,
 layout: "background"
 featureImage: "/img/default-feature.jpg"
 draft: false
+aliases:
+  - /en/
 ---
 
 <img src="/img/default-feature.jpg" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px; margin-bottom: 2rem;" alt="Words of Life Library Banner">

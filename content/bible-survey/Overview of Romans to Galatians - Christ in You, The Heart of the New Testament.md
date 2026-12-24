@@ -11,6 +11,8 @@ draft: false
 featureImage: /img/default-feature.jpg
 aliases:
   - /bible-survey/overview-of-romans-to-galatians---christ-in-you---the-heart-of-the-new-testament/
+  - /big-picture-of-the-bible/overview-of-romans-to-galatians---christ-in-you---the-heart-of-the-new-testament/
+  - /blog/overview-of-romans-to-galatians---christ-in-you---the-heart-of-the-new-testament/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections.
 

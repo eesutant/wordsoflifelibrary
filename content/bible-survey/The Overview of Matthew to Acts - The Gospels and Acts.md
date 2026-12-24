@@ -11,6 +11,7 @@ draft: false
 featureImage: /img/default-feature.jpg
 aliases:
   - /bible-survey/overview-of-matthew-to-acts---the-gospels-and-acts/
+  - /big-picture-of-the-bible/overview-of-matthew-to-acts---the-gospels-and-acts/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections.
 

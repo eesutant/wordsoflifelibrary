@@ -11,6 +11,7 @@ draft: false
 featureImage: /img/default-feature.jpg
 aliases:
   - /big-picture-of-the-bible/overview-of-new-testament---a-story-of-encounter-and-fulfillment/
+  - /blog/overview-of-new-testament---a-story-of-encounter-and-fulfillment
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections_
 

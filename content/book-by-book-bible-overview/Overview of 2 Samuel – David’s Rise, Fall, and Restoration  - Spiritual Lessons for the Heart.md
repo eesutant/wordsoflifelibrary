@@ -24,6 +24,8 @@ tags:
 date: 2026-04-01
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /book-by-book-bible-overview/overview-of-2-samuel--the-story-of-david---the-man-after-gods-heart/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections_
 
