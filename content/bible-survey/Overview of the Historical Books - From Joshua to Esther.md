@@ -9,6 +9,10 @@ tags:
 date: 2026-01-11
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /bible-survey/overview-of-the-historical-book-from-joshua-to-esther---the-message-of-history/
+  - /big-picture-of-the-bible/overview-of-the-historical-book-from-joshua-to-esther---the-message-of-history/
+  - /blog/overview-of-the-historical-book-from-joshua-to-esther---the-message-of-history/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections.
 
