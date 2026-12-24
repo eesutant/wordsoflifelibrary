@@ -9,6 +9,8 @@ tags:
 date: 2026-01-17
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /bible-survey/overview-of-romans-to-galatians---christ-in-you---the-heart-of-the-new-testament/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections.
 
