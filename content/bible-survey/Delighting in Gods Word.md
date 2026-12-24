@@ -9,6 +9,8 @@ tags:
 date: 2026-01-22
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /big-picture-of-the-bible/delighting-in-gods-word/
 ---
 **Preface**
 
