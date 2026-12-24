@@ -9,6 +9,9 @@ tags:
 date: 2026-01-13
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /big-picture-of-the-bible/overview-of-the-first-eight-prophetic-books---isaiah-to-obadiah---promises-in-action/
+  - /blog/overview-of-the-first-eight-prophetic-books---isaiah-to-obadiah---promises-in-action/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections.
 
