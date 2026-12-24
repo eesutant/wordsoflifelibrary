@@ -9,6 +9,8 @@ tags:
 date: 2026-01-18
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /bible-survey/overview-of-ephesians-to-philemon---you-in-christ-the-shared-life-of-the-body/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections.
 
