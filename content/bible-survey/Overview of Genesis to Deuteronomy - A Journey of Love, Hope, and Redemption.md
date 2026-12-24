@@ -9,6 +9,8 @@ tags:
 date: 2025-09-18
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /blog/overview-of-genesis-to-deuteronomy---a-journey-of-love-hope-and-redemption/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections_
 
