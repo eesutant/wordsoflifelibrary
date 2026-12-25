@@ -1,5 +1,5 @@
 ---
-title: Overview of Mark - The Servant King Who Saved Others by Not Saving Himself 🟢 NEW
+title: Overview of Mark - The Servant King Who Saved Others by Not Saving Himself
 description: A fast-paced overview of the Gospel of Mark that reveals Jesus as the Servant King who came not to be served, but to serve and give His life as a ransom for many.
 categories:
   - Biblical_Overview
