@@ -6,7 +6,7 @@ publishDir = "docs"
 # https://blowfish.page/docs/getting-started/
 
 theme = "blowfish"
-baseURL = "https://wordsoflifelibrary.org/"
+baseURL = "https://www.wordsoflifelibrary.org/"
 
 ignoreFiles = ["/content/templates/.*", "/content/.obsidian/.*"]
 
