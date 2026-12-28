@@ -32,6 +32,8 @@ keywords:
 date: 2026-07-22
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /book-by-book-bible-overview/overview-of-jeremiah---the-weeping-prophet-and-the-faithful-goduntitled/
 ---
 Adapted from insights by Ray C. Stedman and other biblical reflections.  
   

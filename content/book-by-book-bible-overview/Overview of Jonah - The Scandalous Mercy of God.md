@@ -34,6 +34,8 @@ keywords:
 date: 2026-09-17
 draft: false
 featureImage: /img/default-feature.jpg
+aliases:
+  - /book-by-book-bible-overview/overview-of-jonah---the-scandalous-mercy-of-god-untitled/
 ---
  Adapted from insights by Ray C. Stedman and other biblical reflections.  
   
