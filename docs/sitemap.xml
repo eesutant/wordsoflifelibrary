@@ -386,4 +386,9 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
+  <url>
+    <loc>https://www.wordsoflifelibrary.org/book-by-book-bible-overview/overview-of-romans---the-gospel-that-changes-everything/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
