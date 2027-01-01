@@ -1,5 +1,5 @@
 ---
-title: Overview of Luke - The Son of Man Who Reveals What It Means to Be Human 🟢 NEW
+title: Overview of Luke - The Son of Man Who Reveals What It Means to Be Human
 description: A reader-focused overview of the Gospel of Luke that explores Jesus as the Son of Man who reveals true humanity, seeks the lost, and restores people to the life God intended.
 categories:
   - Bible_Overview
