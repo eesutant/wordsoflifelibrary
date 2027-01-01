@@ -287,5 +287,5 @@ For more references, please see the following:
 
 - [Romans: The Master Key to Scripture](https://www.raystedman.org/bible-overview/adventuring/romans-the-master-key-to-scripture)
 - [Bible Project: Romans Part 1](https://bibleproject.com/videos/romans-1-4/)
-- [Bible Project: Acts Part 2](https://bibleproject.com/videos/romans-5-16/)
+- [Bible Project: Romans Part 2](https://bibleproject.com/videos/romans-5-16/)
 - [The Gospel Coalition - Commentary on Romans](https://www.thegospelcoalition.org/commentary/romans/)
