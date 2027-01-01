@@ -33,7 +33,7 @@ keywords:
   - Christian_Transformation
   - Romans_Bible_Study
   - Paul_Letters_to_Romans
-date: 2027-01-02
+date: 2027-01-01
 draft: false
 featureImage: /img/default-feature.jpg
 ---
