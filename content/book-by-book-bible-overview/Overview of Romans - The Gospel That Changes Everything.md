@@ -1,6 +1,6 @@
 ---
 title: Overview of Romans - The Gospel That Changes Everything 🟢 NEW
-description: An accessible study guide exploring how the risen Jesus continues his work through the Holy Spirit and the early church in Acts, bridging the Gospels to the Epistles and calling believers today to Spirit-empowered witness.
+description: Explore the Book of Romans and discover how God's grace brings salvation through faith in Jesus Christ, transforms lives, and offers lasting hope.
 categories:
   - Bible_Survey
   - New_Testament
@@ -33,6 +33,7 @@ keywords:
   - Christian_Transformation
   - Romans_Bible_Study
   - Paul_Letters_to_Romans
+date: 2027-01-02
 draft: false
 featureImage: /img/default-feature.jpg
 ---
